@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="270" viewBox="0 0 720 270">
+  <rect width="720" height="270" fill="#0f172a"/>
+  <g fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M70 78h56l14 16h120l14-16h56v122H70z"/>
+    <path d="M70 106h260"/>
+  </g>
+  <g stroke="#7dd3fc" stroke-width="2.5" stroke-linecap="round">
+    <path d="M96 132h150M96 152h210M96 172h120"/>
+  </g>
+  <circle cx="540" cy="135" r="46" fill="none" stroke="#38bdf8" stroke-width="3"/>
+  <path d="M572 167l28 28" stroke="#38bdf8" stroke-width="6" stroke-linecap="round"/>
+  <text x="70" y="234" font-family="system-ui, sans-serif" font-size="26" fill="#e0f2fe">文件夹导入器</text>
+  <text x="70" y="258" font-family="system-ui, sans-serif" font-size="14" fill="#7dd3fc">目录 → 结构化索引 → 交给导师规划学习路线</text>
+</svg>

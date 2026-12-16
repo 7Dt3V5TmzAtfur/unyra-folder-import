@@ -1,0 +1,16 @@
+{
+  "name": "unyra-folder-import-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone source for the unyra folder-import plugin. Build with `npm install && npm run build`.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "react": "^19.3.0",
+    "typescript": "~7.0.2"
+  }
+}

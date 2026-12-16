@@ -1,0 +1,15 @@
+# 依赖与构建产物
+node_modules/
+dist/
+.plugin-build/
+
+# 插件运行时私有数据（由宿主生成）
+data.jsonl
+kv.json
+enabled.json
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

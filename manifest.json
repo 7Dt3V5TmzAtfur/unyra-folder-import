@@ -1,0 +1,9 @@
+{
+  "name": "文件夹导入器",
+  "version": "1.0.0",
+  "description": "用 webkitdirectory 选择一个真实文件夹，生成带预算截断的结构化索引（目录骨架 + 文件清单 + 核心文档摘录 + SKILL.md 元数据），可插入当前讲义或复制给导师，作为「读文件夹 → 规划学习路线」的输入。插件本身不调用模型。",
+  "author": "unyra local plugin",
+  "apiVersion": "4",
+  "main": "main.tsx",
+  "permissions": ["files", "docs", "clipboard"]
+}
